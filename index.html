@@ -72,12 +72,12 @@ p{margin:0 0 1em}a{color:var(--wine2)}
 .art{margin:0;position:relative;border-radius:18px 18px 0 0;overflow:hidden;aspect-ratio:4/5;max-height:560px;width:100%;justify-self:center}
 .art img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 40%}
 .art figcaption{position:absolute;left:0;right:0;bottom:0;padding:28px 18px 14px;font-size:14px;color:#fff;background:linear-gradient(transparent,rgba(20,5,12,.75))}
-@media(min-width:761px){.art{max-width:460px}
-.hero{padding-top:clamp(20px,3vh,40px)}
-.hero h1{font-size:clamp(36px,min(5vw,7vh),60px)}
-.hero p.lead{font-size:clamp(16px,2.3vh,19px)}
-.art{aspect-ratio:auto;height:clamp(300px,calc(100svh - 190px),560px);max-height:none}
-.hero .txt{padding-bottom:clamp(20px,3vh,48px)}}
+@media(min-width:761px){
+.hero{height:calc(100svh - var(--chrome,122px));min-height:460px;max-height:820px;padding-top:clamp(20px,3vh,40px)}
+.hero .wrap{height:100%;align-items:stretch}
+.hero .txt{align-self:center;padding-bottom:0}
+.hero h1{font-size:clamp(40px,min(5.2vw,8.5vh),68px)}
+.art{max-width:480px;height:100%;aspect-ratio:auto;max-height:none;align-self:end}}
 @media(max-width:760px){.hero .wrap{grid-template-columns:1fr}.hero .txt{padding-bottom:0}}
 </style>
 <header class="top"><div class="wrap">
@@ -297,5 +297,6 @@ footer{padding:24px max(5vw,16px);font-size:14px;color:var(--soft);text-align:ce
 </div></section>
 
 <footer>© 2026 maglioccodolce.it · un progetto di Tenuta Celimarro</footer>
+<script>{const fit=()=>{const h=document.querySelector('.top'),t=document.querySelector('.toc');if(h&&t)document.documentElement.style.setProperty('--chrome',(h.offsetHeight+t.offsetHeight)+'px')};fit();addEventListener('resize',fit);document.fonts&&document.fonts.ready.then(fit)}</script>
 </body>
 </html>
