@@ -10,6 +10,9 @@
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="theme-color" content="#5a0f2e">
+<link rel="alternate" hreflang="it" href="https://www.maglioccodolce.it/">
+<link rel="alternate" hreflang="en" href="https://www.maglioccodolce.it/en/">
+<link rel="alternate" hreflang="x-default" href="https://www.maglioccodolce.it/">
 <link rel="canonical" href="https://www.maglioccodolce.it/">
 <meta property="og:type" content="article">
 <meta property="og:title" content="Magliocco Dolce: il grande rosso autoctono della Calabria">
@@ -66,6 +69,13 @@ p{margin:0 0 1em}a{color:var(--wine2)}
 .cta-s{background:var(--wine);color:#fff;font-weight:700;padding:10px 20px;border-radius:999px;text-decoration:none;min-height:44px;display:inline-flex;align-items:center;gap:8px}
 .cta-s:hover{filter:brightness(1.25)}
 .cta-s:focus-visible,.brand:focus-visible{outline:2px solid var(--wine2);outline-offset:3px}
+.right{display:flex;align-items:center;gap:12px}
+.lang{display:flex;gap:4px;border:1px solid var(--line);border-radius:999px;padding:3px}
+.lang a{display:inline-flex;align-items:center;gap:6px;min-height:38px;padding:0 10px;border-radius:999px;text-decoration:none;color:var(--soft);font-weight:700;font-size:14px}
+.lang a svg{width:22px;height:15px;border-radius:2px;box-shadow:0 0 0 1px rgba(0,0,0,.15);flex:none}
+.lang a[aria-current]{background:var(--zone);color:var(--ink)}
+.lang a:hover{color:var(--ink)}.lang a:focus-visible{outline:2px solid var(--wine2);outline-offset:2px}
+@media(max-width:520px){.lang a span{display:none}.lang a{padding:0 8px}.cta-s{padding:10px 14px}}
 @media(max-width:460px){.brand small{display:none}.brand b{font-size:20px}}
 .hero{background:var(--wine);color:#fff;padding:clamp(24px,4vw,56px) max(5vw,16px) 0}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(20px,4vw,56px);align-items:end}
@@ -89,7 +99,7 @@ p{margin:0 0 1em}a{color:var(--wine2)}
    <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 3c1 4 0 6-2 8" stroke="#5a7a2a" stroke-width="2.5" fill="none" stroke-linecap="round"/><path d="M21 7c5-4 12-2 14 3-5 1-10 1-14-3z" fill="#6f9a35"/><g style="fill:var(--wine2)"><circle cx="13" cy="15" r="5"/><circle cx="23" cy="15" r="5"/><circle cx="18" cy="23" r="5"/><circle cx="28" cy="22" r="4.5"/><circle cx="9" cy="23" r="4.5"/><circle cx="14" cy="31" r="4.5"/><circle cx="23" cy="31" r="4.5"/><circle cx="18" cy="38" r="3"/></g></svg>
    <span><b>Magliocco Dolce</b><small>Il grande rosso della Calabria</small></span>
   </a>
-  <a class="cta-s" href="#cantina">Acquista il vino</a>
+  <div class="right"><nav class="lang" aria-label="Lingua"><a href="/" hreflang="it" lang="it" aria-current="true" title="Italiano"><svg viewBox="0 0 3 2" aria-hidden="true"><rect width="1" height="2" fill="#009246"/><rect x="1" width="1" height="2" fill="#fff"/><rect x="2" width="1" height="2" fill="#ce2b37"/></svg><span>IT</span></a><a href="/en/" hreflang="en" lang="en" title="English"><svg viewBox="0 0 60 30" aria-hidden="true"><clipPath id="uk"><path d="M0 0v30h60V0z"/></clipPath><clipPath id="ukt"><path d="M30 15h30v15zv15H0zH0V0zV0h30z"/></clipPath><g clip-path="url(#uk)"><path d="M0 0v30h60V0z" fill="#012169"/><path d="M0 0l60 30m0-30L0 30" stroke="#fff" stroke-width="6"/><path d="M0 0l60 30m0-30L0 30" clip-path="url(#ukt)" stroke="#C8102E" stroke-width="4"/><path d="M30 0v30M0 15h60" stroke="#fff" stroke-width="10"/><path d="M30 0v30M0 15h60" stroke="#C8102E" stroke-width="6"/></g></svg><span>EN</span></a></nav><a class="cta-s" href="#cantina">Acquista il vino</a></div>
 </div></header>
 
 <section class="hero">
